@@ -2,7 +2,10 @@
 __pycache__/
 .env
 videos/
-output*/
-*.mp4
 *.pt
 *.zip
+output*/
+
+!output_v04/
+*.mp4
+!output_v04/**/filtered/*_preview.mp4

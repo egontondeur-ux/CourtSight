@@ -1,0 +1,37 @@
+C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\.venv\Scripts\python.exe -u C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\detect_v04_raw.py --video C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\videos\15750079_2160_3840_60fps.mp4 --output C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\05_15750079_2160_3840_60fps\raw --weights yolo11s.pt --imgsz 1280 --ball-imgsz 1280 --conf 0.15 --ball-conf 0.1 --tiles 2 --device auto
+Device: 0; CUDA available: True
+25 frames | 3.1 FPS
+50 frames | 4.0 FPS
+75 frames | 4.5 FPS
+100 frames | 4.7 FPS
+125 frames | 4.8 FPS
+150 frames | 5.0 FPS
+175 frames | 5.0 FPS
+200 frames | 5.1 FPS
+225 frames | 5.2 FPS
+250 frames | 5.2 FPS
+275 frames | 5.2 FPS
+300 frames | 5.3 FPS
+325 frames | 5.3 FPS
+350 frames | 5.3 FPS
+375 frames | 5.3 FPS
+400 frames | 5.3 FPS
+425 frames | 5.4 FPS
+450 frames | 5.4 FPS
+475 frames | 5.4 FPS
+500 frames | 5.4 FPS
+525 frames | 5.5 FPS
+550 frames | 5.5 FPS
+575 frames | 5.5 FPS
+600 frames | 5.5 FPS
+625 frames | 5.5 FPS
+650 frames | 5.5 FPS
+675 frames | 5.5 FPS
+700 frames | 5.5 FPS
+725 frames | 5.5 FPS
+750 frames | 5.5 FPS
+Frames: 769; processing speed: 5.5 FPS
+Frames with raw ball candidates: 682/769 (88.7%)
+Total ball candidates: 1346. Coverage is not accuracy.
+Video: C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\05_15750079_2160_3840_60fps\raw\15750079_2160_3840_60fps_tracked.mp4
+CSV: C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\05_15750079_2160_3840_60fps\raw\15750079_2160_3840_60fps_detections.csv

@@ -1,0 +1,13 @@
+C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\.venv\Scripts\python.exe -u C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\detect_v04_raw.py --video C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\videos\12819128_3840_2160_30fps.mp4 --output C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\02_12819128_3840_2160_30fps\raw --weights yolo11s.pt --imgsz 1280 --ball-imgsz 1280 --conf 0.15 --ball-conf 0.1 --tiles 2 --device auto
+Device: 0; CUDA available: True
+25 frames | 3.8 FPS
+50 frames | 5.0 FPS
+75 frames | 5.5 FPS
+100 frames | 5.8 FPS
+125 frames | 6.0 FPS
+150 frames | 6.1 FPS
+Frames: 157; processing speed: 6.2 FPS
+Frames with raw ball candidates: 104/157 (66.2%)
+Total ball candidates: 128. Coverage is not accuracy.
+Video: C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\02_12819128_3840_2160_30fps\raw\12819128_3840_2160_30fps_tracked.mp4
+CSV: C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\02_12819128_3840_2160_30fps\raw\12819128_3840_2160_30fps_detections.csv

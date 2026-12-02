@@ -1,0 +1,49 @@
+C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\.venv\Scripts\python.exe -u C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\detect_v04_raw.py --video C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\videos\12779238_2160_3840_30fps.mp4 --output C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\01_12779238_2160_3840_30fps\raw --weights yolo11s.pt --imgsz 1280 --ball-imgsz 1280 --conf 0.15 --ball-conf 0.1 --tiles 2 --device auto
+Device: 0; CUDA available: True
+
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 2% ──────────── 433.8KB/18.4MB 4.2MB/s 0.1s<4.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 10% ━─────────── 1.9/18.4MB 14.1MB/s 0.2s<1.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 21% ━━╸───────── 4.0/18.4MB 21.3MB/s 0.3s<0.7s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 32% ━━━╸──────── 6.1/18.4MB 20.4MB/s 0.4s<0.6s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 36% ━━━━──────── 6.7/18.4MB 2.2MB/s 0.7s<5.4s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 42% ━━━━━─────── 7.8/18.4MB 11.0MB/s 0.8s<1.0s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 48% ━━━━━╸────── 9.0/18.4MB 11.8MB/s 0.9s<0.8s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 49% ━━━━━╸────── 9.1/18.4MB 124.4KB/s 1.2s<1:16
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 51% ━━━━━━────── 9.4/18.4MB 282.1KB/s 1.6s<32.7s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 57% ━━━━━━╸───── 10.7/18.4MB 12.4MB/s 1.7s<0.6s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 68% ━━━━━━━━──── 12.5/18.4MB 18.4MB/s 1.8s<0.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 72% ━━━━━━━━╸─── 13.3/18.4MB 2.4MB/s 2.1s<2.1s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 79% ━━━━━━━━━╸── 14.6/18.4MB 13.0MB/s 2.2s<0.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 82% ━━━━━━━━━╸── 15.3/18.4MB 2.3MB/s 2.5s<1.4s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 86% ━━━━━━━━━━── 16.0/18.4MB 7.4MB/s 2.6s<0.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 95% ━━━━━━━━━━━─ 17.5/18.4MB 4.4MB/s 3.0s<0.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s.pt to 'yolo11s.pt': 100% ━━━━━━━━━━━━ 18.4MB 6.0MB/s 3.1s
+25 frames | 3.4 FPS
+50 frames | 4.5 FPS
+75 frames | 5.1 FPS
+100 frames | 5.4 FPS
+125 frames | 5.6 FPS
+150 frames | 5.8 FPS
+175 frames | 5.9 FPS
+200 frames | 6.0 FPS
+225 frames | 6.1 FPS
+250 frames | 6.1 FPS
+275 frames | 6.2 FPS
+300 frames | 6.2 FPS
+325 frames | 6.2 FPS
+350 frames | 6.2 FPS
+375 frames | 6.3 FPS
+400 frames | 6.3 FPS
+425 frames | 6.4 FPS
+450 frames | 6.4 FPS
+475 frames | 6.4 FPS
+500 frames | 6.4 FPS
+525 frames | 6.4 FPS
+550 frames | 6.4 FPS
+575 frames | 6.4 FPS
+600 frames | 6.4 FPS
+Frames: 624; processing speed: 6.4 FPS
+Frames with raw ball candidates: 559/624 (89.6%)
+Total ball candidates: 808. Coverage is not accuracy.
+Video: C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\01_12779238_2160_3840_30fps\raw\12779238_2160_3840_30fps_tracked.mp4
+CSV: C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\01_12779238_2160_3840_30fps\raw\12779238_2160_3840_30fps_detections.csv

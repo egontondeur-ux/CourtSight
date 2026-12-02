@@ -1,0 +1,23 @@
+{
+  "video": "13386342_3840_2160_24fps.mp4",
+  "frames": 385,
+  "source_fps": 24.0,
+  "duration_seconds": 16.042,
+  "pitch_region_frames": 385,
+  "pitch_uncertain_frames": 0,
+  "camera_motion_failures": 0,
+  "person_detections_raw": 3990,
+  "person_detections_kept": 3990,
+  "person_detections_filtered": 0,
+  "ball_candidates_raw": 1388,
+  "ball_candidates_kept": 713,
+  "stationary_candidates_flagged": 675,
+  "stationary_clusters": 4,
+  "ball_candidate_frames_raw": 382,
+  "ball_candidate_frames_kept": 341,
+  "raw_candidate_coverage_pct": 99.22,
+  "kept_candidate_coverage_pct": 88.57,
+  "filter_seconds": 28.2,
+  "accuracy": "NOT_MEASURED",
+  "manual_review": "PENDING"
+}

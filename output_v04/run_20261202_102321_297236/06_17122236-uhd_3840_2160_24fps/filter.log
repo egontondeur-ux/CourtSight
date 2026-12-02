@@ -1,0 +1,24 @@
+C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\.venv\Scripts\python.exe -u C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\filter_v04.py --video C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\videos\17122236-uhd_3840_2160_24fps.mp4 --detections C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\06_17122236-uhd_3840_2160_24fps\raw\17122236-uhd_3840_2160_24fps_detections.csv --output C:\Users\egont\OneDrive\Documenten\CourtSight_v0_1\output_v04\run_20261202_102321_297236\06_17122236-uhd_3840_2160_24fps\filtered --radius 7.0 --stationary-seconds 1.0
+{
+  "video": "17122236-uhd_3840_2160_24fps.mp4",
+  "frames": 93,
+  "source_fps": 24.0,
+  "duration_seconds": 3.875,
+  "pitch_region_frames": 14,
+  "pitch_uncertain_frames": 79,
+  "camera_motion_failures": 79,
+  "person_detections_raw": 1113,
+  "person_detections_kept": 976,
+  "person_detections_filtered": 137,
+  "ball_candidates_raw": 301,
+  "ball_candidates_kept": 301,
+  "stationary_candidates_flagged": 0,
+  "stationary_clusters": 0,
+  "ball_candidate_frames_raw": 92,
+  "ball_candidate_frames_kept": 92,
+  "raw_candidate_coverage_pct": 98.92,
+  "kept_candidate_coverage_pct": 98.92,
+  "filter_seconds": 5.26,
+  "accuracy": "NOT_MEASURED",
+  "manual_review": "PENDING"
+}

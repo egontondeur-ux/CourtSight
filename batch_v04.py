@@ -1,4 +1,4 @@
-r"""Process each video in its own subprocess, using identical settings.
+"""Process each video in its own subprocess, using identical settings.
 Run from your CourtSight folder: .venv\Scripts\python.exe batch_v04.py
 """
 import argparse
